@@ -4,7 +4,7 @@
 
 **四路鱼眼环视实时显示 · 面向坦克400 Hi4-T 车机的自研开源项目**
 
-[![License: MIT + Non-Commercial](https://img.shields.io/badge/License-MIT%20%2B%20Non--Commercial-yellow)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-red)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%20Car%20Head%20Unit-blue)](#运行环境)
 [![API](https://img.shields.io/badge/API-21%2B%20%7C%20target%2028-green)](#构建)
 [![Version](https://img.shields.io/badge/version-v0.3-blue)](../../releases)
@@ -15,7 +15,8 @@
 
 > ## ⚠️ 许可声明：禁止商用
 >
-> 本项目采用 **MIT 许可证 + 非商用附加条款**（见 [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md)）。
+> 本项目**不采用 MIT 许可，也不采用任何允许商用的许可**，而是采用专为软件设计的
+> **PolyForm Noncommercial License 1.0.0**（见 [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md)）。
 > 仅供**个人学习、技术研究、非营利技术交流及本人自有车辆使用**，**禁止任何形式的商业用途**
 > （销售、付费服务、集成进收费产品/固件、营利性主体经营使用等）。
 > 商业用途须事先取得版权持有人书面许可。
@@ -113,7 +114,7 @@ cd app && ./build.sh
 
 ```
 .
-├── LICENSE                       # MIT + 非商用附加条款
+├── LICENSE                       # PolyForm Noncommercial 1.0.0 官方全文 + 许可方声明
 ├── NOTICE.md                     # 非商用与免责声明
 ├── CHANGELOG.md
 ├── README.md
@@ -143,7 +144,16 @@ cd app && ./build.sh
 
 ## 许可
 
-MIT License + 非商用附加条款，Copyright (c) 2026 张云浩 (yonah0704)。
-详见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
-注意：标准 MIT 本身允许商用，本项目通过附加条款明确排除商用；因此 GitHub 可能将许可识别为
-Other。若你希望使用 OSI 标准许可，请联系版权持有人另行授权。
+**PolyForm Noncommercial License 1.0.0**，Copyright (c) 2026 张云浩 (yonah0704)。
+详见 [LICENSE](LICENSE)（官方英文原文 + 中文说明）与 [NOTICE.md](NOTICE.md)。
+
+- **本项目不使用 MIT 许可**：标准 MIT 明文包含 "and/or sell copies"（销售）授权，
+  法律上无法禁止商用，因此已完全弃用。
+- 任何非商业目的均为被允许的目的；明确允许个人研究、学习、爱好项目，以及慈善、
+  教育、公共研究、政府机构等非营利组织使用；**禁止任何商业用途**。
+- 分发时必须随附本许可条款（或官方 URL）及全部 `Required Notice:` 行；
+  修改与衍生作品同样仅限非商业目的，且不得再许可或转让本许可。
+- 违反条款且书面通知后 32 天内未纠正的，所有许可立即终止。
+- 商业用途须事先取得版权持有人（GitHub: yonah0704）**书面许可**，沉默或默示均不构成许可。
+
+GitHub 的许可自动识别会显示 Other / NOASSERTION，这是预期结果，不表示本项目无许可。

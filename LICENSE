@@ -1,53 +1,117 @@
-MIT License (with Non-Commercial Addendum)
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+
+**You** refers to the individual or entity agreeing to these terms.
+
+**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the software under these terms.
+
+**Use** means anything you do with the software requiring one of your licenses.
+
+---
+
+## Licensor's Required Notices / 许可方声明
+
+The following plain-text lines are provided by the licensor as `Required Notice:` lines under the
+"Notices" section above. Anyone distributing any part of this software must pass them on unchanged.
+
+以下各行由许可方按上文 "Notices" 条款以 `Required Notice:` 形式提供，任何分发本软件
+（或其任何部分）者必须原样随附。
+
+Required Notice: Copyright 2026 张云浩 (yonah0704) and tank400-surround-dashcam contributors
+Required Notice: Licensed under PolyForm Noncommercial License 1.0.0 — https://polyformproject.org/licenses/noncommercial/1.0.0
+Required Notice: 禁止任何商业用途 / Commercial use of any kind is strictly prohibited
+Required Notice: 商业授权须书面申请 / Commercial licensing requires prior written permission from GitHub: yonah0704
+Required Notice: 本项目仅限个人学习、技术研究、非营利技术交流及本人自有非营运车辆使用
+
+## 中文说明 / Chinese Summary (non-binding, 供理解用，法律文本以上文英文原文为准)
+
+本项目《坦克400环视行车记录仪及千里眼》**不采用 MIT 许可证**，也不采用任何允许商用的
+开源许可。标准 MIT 明文允许 "sell"（销售）与商业使用，无法满足本项目"一定不允许商用"的
+要求，因此改用专为软件设计的 **PolyForm Noncommercial License 1.0.0**。
+
+该许可要点：
+- 任何非商业目的（noncommercial purpose）都是被允许的目的；
+- 明确允许个人研究、实验、测试、学习、私人娱乐、爱好项目、业余活动，前提是**无预期商业应用**；
+- 明确允许慈善组织、教育机构、公共研究机构、公共安全/卫生组织、环保组织、政府机构使用；
+- 分发时必须随附本许可条款（或上述 URL）与全部 `Required Notice:` 行；
+- 修改与衍生作品仅限被允许（非商业）目的；不得再许可或转让本许可；
+- 违反条款且收到书面通知后 32 天内未完全纠正的，所有许可立即终止；
+- 不附带任何担保，许可方不承担任何责任。
+
+**禁止商业用途**包括但不限于：销售或收费许可本软件/源码/APK/衍生作品；集成进销售、
+租赁或变现的产品、固件、车机、应用、服务；基于本软件提供付费服务或技术支持；由营利性
+主体为其经营、研发交付、生产或内部运营使用；广告/数据/订阅/SaaS 变现；用于商业车队、
+网约/营运/物流车辆等以营利为目的的车辆运营。任何商业用途须事先取得版权持有人
+（GitHub: yonah0704）**书面许可**，沉默或默示均不构成许可。
+
+**车辆与厂商免责**：本项目用于版权持有人本人自有车辆的技术研究。文中车内服务地址、
+组件名与参数均来自对该车的观察，与任何汽车厂商无关，亦未获其认可。改装车机存在导致
+系统异常、失去保修或影响行车安全的风险，使用者自行承担全部后果。请勿用于违反法律法规
+或影响行车安全的场景；行车使用时以安全驾驶为先。
 
 Copyright (c) 2026 张云浩 (yonah0704) and tank400-surround-dashcam contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
--------------------------------------------------------------------------------
-附加条款：非商用限制 / Additional Non-Commercial Restriction
--------------------------------------------------------------------------------
-Notwithstanding anything to the contrary in the MIT License text above, the
-copyright holders impose the following additional restriction on the Software
-and its documentation:
-
-  Commercial use of the Software is NOT permitted. "Commercial use" includes,
-  without limitation, selling the Software or any derivative work, offering it
-  as a paid product or service, embedding it in products or firmware that are
-  sold or licensed for a fee, using it to provide commercial services, and any
-  use by or on behalf of a for-profit entity for business purposes.
-
-  Permitted uses are limited to personal study, personal research, non-profit
-  technical exchange, and use on one's own privately owned vehicle.
-
-  Any commercial use requires separate prior written permission from the
-  copyright holders.
-
-尽管上文 MIT 许可证正文包含 "sell"（销售）等授权措辞，版权持有人对本项目
-附加如下限制，且本附加条款优先于 MIT 正文中的任何相反表述：
-
-  **禁止任何商业用途。** 商业用途包括但不限于：销售本软件或其衍生作品；将其
-  作为付费产品/服务提供；集成到用于销售或收费的产品、固件中；用于对外提供
-  商业服务；以及任何营利性主体出于经营目的的使用。
-
-  允许的范围仅限：个人学习、个人技术研究、非营利性技术交流，以及在本人自有
-  车辆上的使用。任何商业用途须事先取得版权持有人的书面许可。
-
-注：由于附加了非商用限制，本许可并非 OSI 认证的"标准 MIT 许可证"，
-而是 "MIT + 非商用附加条款"（GitHub 可能显示为 Other）。

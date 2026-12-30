@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// 禁止任何商业用途；详见仓库根目录 LICENSE 与 NOTICE.md
 package com.car.fisheye;
 
 import android.app.Activity;
