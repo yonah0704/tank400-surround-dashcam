@@ -1,0 +1,28 @@
+# 构建产物（源码可自行 ./build.sh 重建）
+build/
+out/
+
+# 已编译安装包（正式版本见 GitHub Releases）
+*.apk
+*.apks
+
+# 本地签名密钥（切勿提交）
+*.keystore
+*.jks
+keystore.properties
+
+# 调试落盘数据
+*.h264
+*.raw
+*.pcm
+screen.png
+sv*.png
+stream_ch*.h264
+
+# 系统与编辑器
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml

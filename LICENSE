@@ -1,0 +1,53 @@
+MIT License (with Non-Commercial Addendum)
+
+Copyright (c) 2026 张云浩 (yonah0704) and tank400-surround-dashcam contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+附加条款：非商用限制 / Additional Non-Commercial Restriction
+-------------------------------------------------------------------------------
+Notwithstanding anything to the contrary in the MIT License text above, the
+copyright holders impose the following additional restriction on the Software
+and its documentation:
+
+  Commercial use of the Software is NOT permitted. "Commercial use" includes,
+  without limitation, selling the Software or any derivative work, offering it
+  as a paid product or service, embedding it in products or firmware that are
+  sold or licensed for a fee, using it to provide commercial services, and any
+  use by or on behalf of a for-profit entity for business purposes.
+
+  Permitted uses are limited to personal study, personal research, non-profit
+  technical exchange, and use on one's own privately owned vehicle.
+
+  Any commercial use requires separate prior written permission from the
+  copyright holders.
+
+尽管上文 MIT 许可证正文包含 "sell"（销售）等授权措辞，版权持有人对本项目
+附加如下限制，且本附加条款优先于 MIT 正文中的任何相反表述：
+
+  **禁止任何商业用途。** 商业用途包括但不限于：销售本软件或其衍生作品；将其
+  作为付费产品/服务提供；集成到用于销售或收费的产品、固件中；用于对外提供
+  商业服务；以及任何营利性主体出于经营目的的使用。
+
+  允许的范围仅限：个人学习、个人技术研究、非营利性技术交流，以及在本人自有
+  车辆上的使用。任何商业用途须事先取得版权持有人的书面许可。
+
+注：由于附加了非商用限制，本许可并非 OSI 认证的"标准 MIT 许可证"，
+而是 "MIT + 非商用附加条款"（GitHub 可能显示为 Other）。
