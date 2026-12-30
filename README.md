@@ -79,10 +79,10 @@ QNX: camcorder -n VCAP_ENCODE -s 1 -c /tmp/fe_N.cfg   (每路一个进程, 输�
 
 ## 安装与使用
 
-从 [Releases](../../releases) 下载 `...-v0.3.apk` 并安装：
+从 [Releases](../../releases) 下载 `tank400-surround-dashcam-v0.3.apk` 并安装：
 
 ```bash
-adb install -r 坦克400环视行车记录仪及千里眼-v0.3.apk
+adb install -r tank400-surround-dashcam-v0.3.apk
 adb shell am start -n com.car.fisheye/.MainActivity
 ```
 
